@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen XML - Proyecto XML</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="xml-resumen.html">Resumen XML</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <article>
+            <h1>Resumen de XML y su uso</h1>
+            
+            <section>
+                <h2>¿Qué es XML?</h2>
+                <p>El lenguaje de marcado extensible (XML) permite definir y almacenar datos de forma compartible. XML admite el intercambio de información entre sistemas de computación, como sitios web, bases de datos y aplicaciones de terceros.</p>
+            </section>
+            
+            <section>
+                <h2>¿Por qué es importante el XML?</h2>
+                <p>XML es un lenguaje de marcado que proporciona reglas para definir cualquier dato. A diferencia de otros lenguajes de programación, XML no puede realizar operaciones de computación por sí mismo.</p>
+                
+                <div class="code-example">
+                    <h3>Ejemplo de estructura XML:</h3>
+                    <pre><code>&lt;libro&gt;
+    &lt;titulo&gt;Introducción a Amazon Web Services&lt;/titulo&gt;
+    &lt;autor&gt;Mark Wilkins&lt;/autor&gt;
+&lt;/libro&gt;</code></pre>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Beneficios de usar XML</h2>
+                <ul>
+                    <li>Respaldo para las transacciones interempresariales</li>
+                    <li>Conservación de la integridad de los datos</li>
+                    <li>Mejora de la eficiencia de búsqueda</li>
+                    <li>Diseño de aplicaciones flexibles</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2>Aplicaciones de XML</h2>
+                <div class="applications-grid">
+                    <div class="app-card">
+                        <h3>Transferencia de datos</h3>
+                        <p>XML permite transferir datos entre sistemas que almacenan información en diferentes formatos.</p>
+                    </div>
+                    <div class="app-card">
+                        <h3>Aplicaciones web</h3>
+                        <p>XML da estructura a los datos que se ven en las páginas web.</p>
+                    </div>
+                    <div class="app-card">
+                        <h3>Documentación</h3>
+                        <p>Se usa para especificar la información estructural de documentos técnicos.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Componentes de un archivo XML</h2>
+                
+                <div class="code-example">
+                    <h3>Ejemplo completo de archivo XML:</h3>
+                    <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;ListaInvitacion&gt;
+    &lt;familia&gt;
+        &lt;tia&gt;
+            &lt;nombre&gt;Cristina&lt;/nombre&gt;
+            &lt;nombre&gt;Estefania&lt;/nombre&gt;
+        &lt;/tia&gt;
+    &lt;/familia&gt;
+&lt;/ListaInvitacion&gt;</code></pre>
+                </div>
+                
+                <h3>Elementos principales:</h3>
+                <ul>
+                    <li><strong>Declaración XML:</strong> Información sobre la versión y codificación</li>
+                    <li><strong>Elemento raíz:</strong> La etiqueta principal que contiene todo el documento</li>
+                    <li><strong>Elementos:</strong> Las distintas etiquetas que estructuran los datos</li>
+                    <li><strong>Atributos:</strong> Información adicional sobre los elementos</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2>Esquema XML</h2>
+                <p>Un esquema XML define reglas o límites para la estructura de un archivo XML.</p>
+                
+                <div class="code-example">
+                    <h3>Ejemplo de XML con esquema:</h3>
+                    <pre><code>&lt;categoria nombre="Tecnologia"&gt;
+    &lt;libro titulo="Learning Amazon Web Services" autor="Mark Wilkins"&gt;
+        &lt;precio&gt;20 USD&lt;/precio&gt;
+    &lt;/libro&gt;
+&lt;/categoria&gt;</code></pre>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Diferencias entre XML y HTML</h2>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>XML</th>
+                            <th>HTML</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Propósito</td>
+                            <td>Almacenar y transportar datos</td>
+                            <td>Presentar y mostrar datos</td>
+                        </tr>
+                        <tr>
+                            <td>Etiquetas</td>
+                            <td>Definidas por el usuario</td>
+                            <td>Predefinidas</td>
+                        </tr>
+                        <tr>
+                            <td>Sensibilidad a mayúsculas</td>
+                            <td>Sí</td>
+                            <td>No</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            
+            <section>
+                <h2>Ejemplo práctico: Catálogo de libros en XML</h2>
+                
+                <div class="code-example">
+                    <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;biblioteca&gt;
+    &lt;libro categoria="Tecnologia"&gt;
+        &lt;titulo&gt;Aprendiendo AWS&lt;/titulo&gt;
+        &lt;autor&gt;Maria Gonzalez&lt;/autor&gt;
+        &lt;anio&gt;2023&lt;/anio&gt;
+        &lt;precio moneda="USD"&gt;29.99&lt;/precio&gt;
+    &lt;/libro&gt;
+    &lt;libro categoria="Programacion"&gt;
+        &lt;titulo&gt;XML para Desarrolladores&lt;/titulo&gt;
+        &lt;autor&gt;Carlos Rodriguez&lt;/autor&gt;
+        &lt;anio&gt;2022&lt;/anio&gt;
+        &lt;precio moneda="EUR"&gt;24.50&lt;/precio&gt;
+    &lt;/libro&gt;
+&lt;/biblioteca&gt;</code></pre>
+                </div>
+            </section>
+        </article>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Proyecto XML. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
